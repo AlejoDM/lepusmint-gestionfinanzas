@@ -6,6 +6,13 @@ Acá se cuenta, versión por versión y con fecha, qué se agregó o se arregló
 
 - **Color en el listado de grupos.** Los grupos compartidos muestran su color también en la lista de grupos, con el mismo tono suave.
 
+## Versión 1.9.0 — 19 de diciembre de 2026
+
+- **Dictar transferencias.** Podés decir "pasé 5 mil de Banco a Efectivo" y la app completa las dos cuentas.
+- **Aviso sin internet.** Si no hay conexión al enviar el audio, la app te lo dice y podés reenviarlo sin grabar de nuevo.
+- **Deslizar o mantener apretado.** En Deudas y Grupos podés editar o archivar deslizando o dejando apretada la fila. Al pie de cada lista hay una leyenda que te lo recuerda.
+- **Movimientos de deuda protegidos.** Un movimiento que pertenece a una deuda no se edita ni se elimina desde Movimientos: te llevamos a la deuda, así el saldo queda bien.
+
 ## Versión 1.8.3 — 24 de noviembre de 2026
 
 - **Del dictado directo al movimiento.** Al terminar de procesar el audio pasás directo al movimiento. Ya no se ve un instante la pantalla de inicio.
