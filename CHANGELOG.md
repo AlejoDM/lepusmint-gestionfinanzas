@@ -6,6 +6,13 @@ Acá se cuenta, versión por versión y con fecha, qué se agregó o se arregló
 
 - **Color en el listado de grupos.** Los grupos compartidos muestran su color también en la lista de grupos, con el mismo tono suave.
 
+## Versión 1.9.1 — 19 de diciembre de 2026
+
+- **Deudas como cualquier movimiento.** Prestar, cobrar, pagar y ajustar una deuda se hace desde Nuevo movimiento, con categoría, fecha y descripción opcionales.
+- **Saldo antes y después.** Antes de guardar ves cómo queda el saldo de la persona.
+- **Buscador y color por persona.** Buscá personas por nombre y elegí un color para cada una; también se ve en sus movimientos.
+- **Dictar deudas.** Podés decir "le presté 20 mil a Nico" y la app arma el movimiento.
+
 ## Versión 1.9.0 — 19 de diciembre de 2026
 
 - **Dictar transferencias.** Podés decir "pasé 5 mil de Banco a Efectivo" y la app completa las dos cuentas.
