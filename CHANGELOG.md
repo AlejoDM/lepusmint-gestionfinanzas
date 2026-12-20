@@ -6,6 +6,10 @@ Acá se cuenta, versión por versión y con fecha, qué se agregó o se arregló
 
 - **Color en el listado de grupos.** Los grupos compartidos muestran su color también en la lista de grupos, con el mismo tono suave.
 
+## Versión 1.9.4 — 20 de diciembre de 2026
+
+- **Ajustes ya no se congela.** Al entrar a Ajustes desde otras pantallas la app dejaba de responder; ahora abre normalmente.
+
 ## Versión 1.9.3 — 20 de diciembre de 2026
 
 - **Cuentas en dólares.** Al crear una cuenta podés elegir pesos o dólares. Las cuentas se muestran agrupadas por moneda, cada una con su subtotal.
