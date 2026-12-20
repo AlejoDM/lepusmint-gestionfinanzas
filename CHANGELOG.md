@@ -6,6 +6,14 @@ Acá se cuenta, versión por versión y con fecha, qué se agregó o se arregló
 
 - **Color en el listado de grupos.** Los grupos compartidos muestran su color también en la lista de grupos, con el mismo tono suave.
 
+## Versión 1.9.5 — 20 de diciembre de 2026
+
+- **Título según lo que registrás.** El formulario dice Nuevo Gasto, Nuevo Ingreso, Nueva Transferencia o Registrar Deuda.
+- **Dólares en verde.** La tarjeta de saldo en dólares y su gráfico son verdes; los de pesos conservan su color, también con colores personalizados.
+- **Resumen movible.** Mantené apretada una tarjeta de ingresos, gastos o balance y arrastrala arriba o abajo para verla mejor. Queda guardada en tu celular, y los montos largos ya no se cortan.
+- **Asistente de voz listo al entrar.** Las opciones de voz aparecen sin tener que tocar nada más.
+- **Ajustes con íconos.** Perfil tiene un ícono de persona y Acerca de un signo de ayuda.
+
 ## Versión 1.9.4 — 20 de diciembre de 2026
 
 - **Ajustes ya no se congela.** Al entrar a Ajustes desde otras pantallas la app dejaba de responder; ahora abre normalmente.
