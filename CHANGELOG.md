@@ -6,6 +6,15 @@ Acá se cuenta, versión por versión y con fecha, qué se agregó o se arregló
 
 - **Color en el listado de grupos.** Los grupos compartidos muestran su color también en la lista de grupos, con el mismo tono suave.
 
+## Versión 1.9.3 — 20 de diciembre de 2026
+
+- **Cuentas en dólares.** Al crear una cuenta podés elegir pesos o dólares. Las cuentas se muestran agrupadas por moneda, cada una con su subtotal.
+- **Transferencias entre pesos y dólares.** Indicás cuánto llega en dólares o la cotización, y la app calcula el otro dato. También podés decirlo por voz.
+- **Saldo en dólares en el inicio.** La tarjeta de saldo se desliza entre pesos y dólares.
+- **Filtro por moneda.** En Movimientos podés ver solo los de pesos o solo los de dólares.
+- **Deudas en dólares.** Podés prestar, cobrar, pagar o ajustar en dólares desde una cuenta en dólares.
+- **Reportes separados por moneda.** Los PDF y el CSV muestran pesos y dólares por separado en vez de sumarlos.
+
 ## Versión 1.9.2 — 20 de diciembre de 2026
 
 - **Ajustes ordenado por temas.** Ajustes es ahora un menú con un módulo por tema (perfil, apariencia, seguridad, finanzas, voz, nube, datos, acerca de y zona de peligro). Cada fila muestra su estado actual.
