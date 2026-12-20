@@ -6,6 +6,12 @@ Acá se cuenta, versión por versión y con fecha, qué se agregó o se arregló
 
 - **Color en el listado de grupos.** Los grupos compartidos muestran su color también en la lista de grupos, con el mismo tono suave.
 
+## Versión 1.9.2 — 20 de diciembre de 2026
+
+- **Ajustes ordenado por temas.** Ajustes es ahora un menú con un módulo por tema (perfil, apariencia, seguridad, finanzas, voz, nube, datos, acerca de y zona de peligro). Cada fila muestra su estado actual.
+- **Buscador que te lleva al lugar.** Al buscar en Ajustes, el resultado abre el módulo y resalta el campo que coincide.
+- **Claves protegidas.** Las claves de IA y el token de Telegram aparecen enmascarados, y cambiarlos pide confirmación si ya había uno cargado.
+
 ## Versión 1.9.1 — 19 de diciembre de 2026
 
 - **Deudas como cualquier movimiento.** Prestar, cobrar, pagar y ajustar una deuda se hace desde Nuevo movimiento, con categoría, fecha y descripción opcionales.
