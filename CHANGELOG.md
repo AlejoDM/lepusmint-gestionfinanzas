@@ -6,6 +6,11 @@ Acá se cuenta, versión por versión y con fecha, qué se agregó o se arregló
 
 - **Color en el listado de grupos.** Los grupos compartidos muestran su color también en la lista de grupos, con el mismo tono suave.
 
+## Versión 1.9.6 — 20 de diciembre de 2026
+
+- **Resumen deslizable.** Ingresos, gastos y balance son tarjetas que deslizás con el dedo. Los montos grandes se ven completos.
+- **QR con los gastos adentro.** El código de una liquidación lleva los gastos. Al escanearlo desde otro celular se abre la importación en LepusMint.
+
 ## Versión 1.9.5 — 20 de diciembre de 2026
 
 - **Título según lo que registrás.** El formulario dice Nuevo Gasto, Nuevo Ingreso, Nueva Transferencia o Registrar Deuda.
