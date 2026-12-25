@@ -2,6 +2,18 @@
 
 Acá se cuenta, versión por versión y con fecha, qué se agregó o se arregló en la app. Lo más nuevo está arriba.
 
+## Versión 1.10.0 — 25 de diciembre de 2026
+
+- **Calculadora en los montos.** Al escribir un monto podés abrir la calculadora y hacer la cuenta ahí (por ejemplo 2500 + 1800).
+- **Cotización del dólar.** Un botón usa la cotización del día (oficial, blue, MEP o tarjeta) para pasar pesos a dólares o al revés.
+- **Deudas más claras.** Tocá un movimiento de deuda para ver su detalle, editarlo o eliminarlo. Los que dictaste por voz guardan el audio para escucharlo.
+- **Tamaño de letra y alto contraste.** En Ajustes → Apariencia podés elegir cuatro tamaños de letra y activar un contraste más fuerte.
+- **Métricas.** Una pantalla nueva para comparar meses, ver tu semana, tus hábitos, gastos fijos contra variables, el ahorro y las deudas a lo largo del tiempo. Se puede exportar en PDF.
+- **Resumen semanal.** Un aviso opcional, en el día y la hora que elijas, que abre tu resumen de la semana.
+- **Escribir en el asistente.** En la hoja del micrófono podés escribir en vez de hablar.
+- **Preguntas sobre tus datos.** Podés preguntarle al asistente cosas como "¿cuánto gasté en delivery este mes?". Responde con tus números y puede llevarte a los movimientos o a la pantalla que corresponda.
+- **Borrar todo también borra los audios.** Al borrar todos los datos de la app, se van también los audios guardados del asistente.
+
 ## Versión 1.8.2 — 23 de noviembre de 2026
 
 - **Color en el listado de grupos.** Los grupos compartidos muestran su color también en la lista de grupos, con el mismo tono suave.
