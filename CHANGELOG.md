@@ -14,10 +14,6 @@ Acá se cuenta, versión por versión y con fecha, qué se agregó o se arregló
 - **Preguntas sobre tus datos.** Podés preguntarle al asistente cosas como "¿cuánto gasté en delivery este mes?". Responde con tus números y puede llevarte a los movimientos o a la pantalla que corresponda.
 - **Borrar todo también borra los audios.** Al borrar todos los datos de la app, se van también los audios guardados del asistente.
 
-## Versión 1.8.2 — 23 de noviembre de 2026
-
-- **Color en el listado de grupos.** Los grupos compartidos muestran su color también en la lista de grupos, con el mismo tono suave.
-
 ## Versión 1.9.6 — 20 de diciembre de 2026
 
 - **Resumen deslizable.** Ingresos, gastos y balance son tarjetas que deslizás con el dedo. Los montos grandes se ven completos.
@@ -69,6 +65,10 @@ Acá se cuenta, versión por versión y con fecha, qué se agregó o se arregló
 - **Del dictado directo al movimiento.** Al terminar de procesar el audio pasás directo al movimiento. Ya no se ve un instante la pantalla de inicio.
 - **Varios movimientos en un solo audio.** Si dictás varios, la app los arma todos y los abre de a uno, con "Movimiento 2 de 4". Podés saltar el que no quieras.
 - **Lápiz y tacho en la lista.** Al deslizar un movimiento, Editar y Eliminar ahora son íconos de lápiz y tacho.
+
+## Versión 1.8.2 — 23 de noviembre de 2026
+
+- **Color en el listado de grupos.** Los grupos compartidos muestran su color también en la lista de grupos, con el mismo tono suave.
 
 ## Versión 1.8.1 — 23 de noviembre de 2026
 
