@@ -2,6 +2,13 @@
 
 Acá se cuenta, versión por versión y con fecha, qué se agregó o se arregló en la app. Lo más nuevo está arriba.
 
+## Versión 1.10.1 — 26 de diciembre de 2026
+
+- **Aviso de novedades al actualizar.** Al abrir la app después de instalar una versión nueva, aparece un aviso con lo que cambió. Se muestra una sola vez por versión.
+- **Contactos con emoji al dictar deudas.** Si dictás el nombre de alguien que guardaste con un emoji (como un corazón), la app lo reconoce y no te propone crear otra persona.
+- **Buscador de personas al dictar.** Si el nombre dictado no coincide con nadie, el selector de personas abre con ese nombre escrito en el buscador.
+- **Resumen semanal más prolijo.** En Ajustes → Seguridad, el aviso ya no se vuelve a programar sin que cambie nada, y si el celular no puede programarlo aparece un aviso en vez de quedar en silencio.
+
 ## Versión 1.10.0 — 25 de diciembre de 2026
 
 - **Calculadora en los montos.** Al escribir un monto podés abrir la calculadora y hacer la cuenta ahí (por ejemplo 2500 + 1800).
