@@ -2,6 +2,19 @@
 
 Acá se cuenta, versión por versión y con fecha, qué se agregó o se arregló en la app. Lo más nuevo está arriba.
 
+## Versión 1.10.2 — 1 de enero de 2027
+
+- **Pantalla Programados.** Desde Movimientos podés ver todo lo que se repite: lo que hay que confirmar, lo vigente y lo terminado. Tiene buscador, filtros y PDF de la lista o de cada uno.
+- **Cancelar, reactivar y eliminar.** Un programado cancelado deja de generar vencimientos y pasa a "Terminados"; lo podés reactivar cuando quieras. Si lo eliminás, los movimientos ya registrados quedan.
+- **Cuotas más fáciles.** Cargá el total o el valor de cada cuota, y la app calcula el otro.
+- **Omitir un vencimiento.** En el inicio, el botón "Omitir" saltea esa vez sin registrar nada.
+- **Carga de movimientos más corta.** Lo programado ya no aparece en el formulario de todos los días: se crea desde Programados.
+- **Elegí qué notificaciones recibir.** En Ajustes → Notificaciones cada aviso tiene su interruptor. Vienen todos prendidos, incluido el resumen semanal.
+- **Meta de ahorro menos insistente.** Avisa como mucho una vez por semana.
+- **Corregido:** un programado que registrabas y después borrabas volvía a aparecer al abrir la app.
+- **Corregido:** el aviso de novedades no aparecía después de actualizar.
+- **Corregido:** algunos avisos abrían una pantalla de ajustes de Android en lugar de mostrarse.
+
 ## Versión 1.10.1 — 26 de diciembre de 2026
 
 - **Aviso de novedades al actualizar.** Al abrir la app después de instalar una versión nueva, aparece un aviso con lo que cambió. Se muestra una sola vez por versión.
