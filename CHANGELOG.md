@@ -2,6 +2,20 @@
 
 Acá se cuenta, versión por versión y con fecha, qué se agregó o se arregló en la app. Lo más nuevo está arriba.
 
+## Versión 1.10.3 — 1 de enero de 2027
+
+- **Programados semanales.** Un programado ahora puede repetirse todas las semanas, el mismo día en que empieza.
+- **Respaldos más seguros.** Si elegís un archivo equivocado, la app lo rechaza y tus datos quedan como estaban. Al restaurar también vuelven tu meta de ahorro y el modo sin cuentas.
+- **Calendario conectado con Programados.** Al final del calendario hay un botón para ir a tus movimientos programados.
+- **Restaurar desde el ZIP.** En Ajustes → Datos → "Importar respaldo" podés elegir el ZIP que guarda la app, sin descomprimirlo. Al terminar, la app se abre de nuevo sola.
+- **El "+" según dónde estés.** Desde Programados, el botón "+" de abajo crea un programado nuevo.
+- **Aviso de actualización más corto.** Muestra lo principal y un botón para ver el detalle en la página de novedades.
+- **Pestañas completas al cargar un movimiento.** Gasto, Ingreso, Transferencia y Deuda ya no se cortan.
+- **Deudas en Métricas.** Lo que te deben y lo que debés se ven en renglones separados.
+- **Corregido:** si fallaba la subida de un respaldo a Google Drive, no se volvía a intentar hasta que cambiaras algo.
+- **Corregido:** la app recién instalada podía subir un respaldo vacío.
+- **Corregido:** el calendario no mostraba los cambios al volver de otra pantalla.
+
 ## Versión 1.10.2 — 1 de enero de 2027
 
 - **Pantalla Programados.** Desde Movimientos podés ver todo lo que se repite: lo que hay que confirmar, lo vigente y lo terminado. Tiene buscador, filtros y PDF de la lista o de cada uno.
